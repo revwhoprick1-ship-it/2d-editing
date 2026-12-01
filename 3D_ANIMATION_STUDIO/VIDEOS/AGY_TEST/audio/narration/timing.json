@@ -1,0 +1,143 @@
+{
+ "voice": "qwen3-tts (Qwen/Qwen3-TTS-12Hz-0.6B-Base)",
+ "sample_rate": 24000,
+ "lines": [
+  {
+   "id": "N01",
+   "who": "N",
+   "text": "The elevator stopped. Floor thirteen.",
+   "start": 0.15,
+   "end": 2.9,
+   "tempo": 1.309
+  },
+  {
+   "id": "M01",
+   "who": "M",
+   "text": "Come on, close!",
+   "start": 3.3,
+   "end": 4.331,
+   "tempo": 1.02
+  },
+  {
+   "id": "N02",
+   "who": "N",
+   "text": "The doors slam shut.",
+   "start": 6.25,
+   "end": 7.723,
+   "tempo": 1.06
+  },
+  {
+   "id": "N03",
+   "who": "N",
+   "text": "Someone pressed thirteen. From inside.",
+   "start": 8.85,
+   "end": 11.751,
+   "tempo": 1.379
+  }
+ ],
+ "words": [
+  {
+   "line": "N01",
+   "text": "The",
+   "start": 0.15,
+   "end": 0.89
+  },
+  {
+   "line": "N01",
+   "text": "elevator",
+   "start": 0.89,
+   "end": 1.07
+  },
+  {
+   "line": "N01",
+   "text": "stopped.",
+   "start": 1.07,
+   "end": 1.45
+  },
+  {
+   "line": "N01",
+   "text": "Floor",
+   "start": 1.87,
+   "end": 2.05
+  },
+  {
+   "line": "N01",
+   "text": "thirteen.",
+   "start": 2.05,
+   "end": 2.43
+  },
+  {
+   "line": "M01",
+   "text": "Come",
+   "start": 3.3,
+   "end": 3.5
+  },
+  {
+   "line": "M01",
+   "text": "on,",
+   "start": 3.5,
+   "end": 3.66
+  },
+  {
+   "line": "M01",
+   "text": "close!",
+   "start": 3.8,
+   "end": 3.94
+  },
+  {
+   "line": "N02",
+   "text": "The",
+   "start": 6.25,
+   "end": 6.39
+  },
+  {
+   "line": "N02",
+   "text": "doors",
+   "start": 6.39,
+   "end": 6.57
+  },
+  {
+   "line": "N02",
+   "text": "slam",
+   "start": 6.57,
+   "end": 6.99
+  },
+  {
+   "line": "N02",
+   "text": "shut.",
+   "start": 6.99,
+   "end": 7.41
+  },
+  {
+   "line": "N03",
+   "text": "Someone",
+   "start": 8.85,
+   "end": 9.65
+  },
+  {
+   "line": "N03",
+   "text": "pressed",
+   "start": 9.65,
+   "end": 9.83
+  },
+  {
+   "line": "N03",
+   "text": "thirteen.",
+   "start": 9.83,
+   "end": 10.25
+  },
+  {
+   "line": "N03",
+   "text": "From",
+   "start": 10.25,
+   "end": 10.97
+  },
+  {
+   "line": "N03",
+   "text": "inside.",
+   "start": 10.97,
+   "end": 11.27
+  }
+ ],
+ "duration": 12.0
+}

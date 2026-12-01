@@ -1,0 +1,209 @@
+{
+ "duration": 12.0,
+ "loop": true,
+ "narration": "narration/narration_raw.wav",
+ "narration_offset": 0.0,
+ "music": "music_score.wav",
+ "music_gain_db": -7,
+ "targets": {
+  "narration_lufs": -16,
+  "master_lufs": -14,
+  "true_peak": -2.0,
+  "duck_db": 7
+ },
+ "cues": [
+  {
+   "t": 0.0,
+   "file": "AUDIO/sound_effects/comedy/cable_hum.flac",
+   "gain": -10,
+   "bus": "amb",
+   "note": "elevator shaft motor hum",
+   "loop": true,
+   "dur": 12.0,
+   "fade_in": 0.4,
+   "fade_out": 0.2
+  },
+  {
+   "t": 0.0,
+   "file": "AUDIO/sound_effects/comedy/dread_drone.flac",
+   "gain": -14,
+   "bus": "amb",
+   "note": "sub-bass dread bed",
+   "loop": true,
+   "dur": 12.0,
+   "fade_in": 0.4,
+   "fade_out": 0.2
+  },
+  {
+   "t": 0.0,
+   "file": "AUDIO/sound_effects/comedy/scare_slam.flac",
+   "gain": -4,
+   "bus": "sfx",
+   "note": "FRAME 0: sudden slam"
+  },
+  {
+   "t": 0.08,
+   "file": "AUDIO/sound_effects/comedy/elevator_ding_eerie.flac",
+   "gain": -7,
+   "bus": "sfx",
+   "note": "eerie floor 13 ding"
+  },
+  {
+   "t": 0.85,
+   "file": "AUDIO/sound_effects/comedy/flicker_buzz.flac",
+   "gain": -9,
+   "bus": "sfx",
+   "note": "fluorescent light flicker"
+  },
+  {
+   "t": 1.6,
+   "file": "AUDIO/sound_effects/comedy/elev_door_slide.flac",
+   "gain": -8,
+   "bus": "sfx",
+   "note": "doors straining wider"
+  },
+  {
+   "t": 2.35,
+   "file": "AUDIO/sound_effects/comedy/flicker_buzz.flac",
+   "gain": -10,
+   "bus": "sfx",
+   "note": "fluorescent stutter"
+  },
+  {
+   "t": 3.2,
+   "file": "AUDIO/sound_effects/movement/whoosh_short.flac",
+   "gain": -8,
+   "bus": "sfx",
+   "note": "cut to button panel"
+  },
+  {
+   "t": 3.45,
+   "file": "AUDIO/sound_effects/environment/button_click.flac",
+   "gain": -5,
+   "bus": "sfx",
+   "note": "frantic CLOSE button press"
+  },
+  {
+   "t": 3.6,
+   "file": "AUDIO/sound_effects/comedy/metal_bang.flac",
+   "gain": -7,
+   "bus": "sfx",
+   "note": "claw banging steel door"
+  },
+  {
+   "t": 3.85,
+   "file": "AUDIO/sound_effects/environment/button_click.flac",
+   "gain": -5,
+   "bus": "sfx",
+   "note": "frantic CLOSE button press"
+  },
+  {
+   "t": 4.1,
+   "file": "AUDIO/sound_effects/bio/heartbeat_lubdub.flac",
+   "gain": -7,
+   "bus": "sfx",
+   "note": "fast heartbeat",
+   "loop": true,
+   "dur": 5.2,
+   "fade_out": 0.2
+  },
+  {
+   "t": 4.25,
+   "file": "AUDIO/sound_effects/environment/button_click.flac",
+   "gain": -5,
+   "bus": "sfx",
+   "note": "frantic CLOSE button press"
+  },
+  {
+   "t": 4.65,
+   "file": "AUDIO/sound_effects/environment/button_click.flac",
+   "gain": -5,
+   "bus": "sfx",
+   "note": "frantic CLOSE button press"
+  },
+  {
+   "t": 5.05,
+   "file": "AUDIO/sound_effects/environment/button_click.flac",
+   "gain": -5,
+   "bus": "sfx",
+   "note": "frantic CLOSE button press"
+  },
+  {
+   "t": 5.3,
+   "file": "AUDIO/sound_effects/comedy/bone_clicks.flac",
+   "gain": -6,
+   "bus": "sfx",
+   "note": "monster neck cracking"
+  },
+  {
+   "t": 6.2,
+   "file": "AUDIO/sound_effects/comedy/metal_slam.flac",
+   "gain": -2,
+   "bus": "sfx",
+   "note": "steel elevator doors slam shut"
+  },
+  {
+   "t": 6.25,
+   "file": "AUDIO/sound_effects/comedy/glitch_stab.flac",
+   "gain": -7,
+   "bus": "sfx",
+   "note": "power failure glitch"
+  },
+  {
+   "t": 7.05,
+   "file": "AUDIO/sound_effects/bio/creature_presence.flac",
+   "gain": -5,
+   "bus": "sfx",
+   "note": "monster dropping behind mascot"
+  },
+  {
+   "t": 8.2,
+   "file": "AUDIO/sound_effects/comedy/bone_clicks.flac",
+   "gain": -6,
+   "bus": "sfx",
+   "note": "monster tilting head behind neck"
+  },
+  {
+   "t": 9.2,
+   "file": "AUDIO/sound_effects/movement/whoosh_short.flac",
+   "gain": -6,
+   "bus": "sfx",
+   "note": "push in on twist"
+  },
+  {
+   "t": 9.55,
+   "file": "AUDIO/sound_effects/environment/button_click.flac",
+   "gain": -2,
+   "bus": "sfx",
+   "note": "claw presses floor 13 from inside"
+  },
+  {
+   "t": 9.6,
+   "file": "AUDIO/sound_effects/comedy/elevator_ding_eerie.flac",
+   "gain": -6,
+   "bus": "sfx",
+   "note": "floor 13 lit from inside"
+  },
+  {
+   "t": 10.35,
+   "file": "AUDIO/sound_effects/comedy/scare_shriek.flac",
+   "gain": -5,
+   "bus": "sfx",
+   "note": "monster jaw unhinges & lunges"
+  },
+  {
+   "t": 10.5,
+   "file": "AUDIO/sound_effects/mimic/metal_screech.flac",
+   "gain": -7,
+   "bus": "sfx",
+   "note": "metallic shriek"
+  },
+  {
+   "t": 11.1,
+   "file": "AUDIO/sound_effects/mimic/loop_swell.flac",
+   "gain": -4,
+   "bus": "sfx",
+   "note": "swell straight into frame 0 slam"
+  }
+ ]
+}

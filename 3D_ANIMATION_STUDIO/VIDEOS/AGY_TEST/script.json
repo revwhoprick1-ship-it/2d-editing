@@ -1,0 +1,46 @@
+{
+ "title": "The Elevator Stopped On Floor 13... From Inside",
+ "duration": 12.0,
+ "fps": 30,
+ "engine": "qwen3-tts",
+ "tempo": 1.06,
+ "qwen_voices": {
+  "N": "Deep, tense, low-key male horror narrator, calm and urgent",
+  "M": "Young adult male voice, panicked and breathless"
+ },
+ "lines": [
+  {
+   "id": "N01",
+   "who": "N",
+   "start": 0.15,
+   "max_end": 2.95,
+   "text": "The elevator stopped. Floor thirteen.",
+   "pause_after": 0.2
+  },
+  {
+   "id": "M01",
+   "who": "M",
+   "start": 3.30,
+   "max_end": 5.80,
+   "text": "Come on, close!",
+   "tempo": 1.02,
+   "pause_after": 0.2
+  },
+  {
+   "id": "N02",
+   "who": "N",
+   "start": 6.25,
+   "max_end": 8.85,
+   "text": "The doors slam shut.",
+   "pause_after": 0.2
+  },
+  {
+   "id": "N03",
+   "who": "N",
+   "start": 8.85,
+   "max_end": 11.80,
+   "text": "Someone pressed thirteen. From inside.",
+   "pause_after": 0.1
+  }
+ ]
+}
