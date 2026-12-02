@@ -1,0 +1,145 @@
+{
+ "title": "The Night-Shift Museum Had One Extra Statue",
+ "duration": 56.0,
+ "fps": 30,
+ "engine": "qwen3-tts",
+ "tempo": 1.07,
+ "lines": [
+  {
+   "id": "N01",
+   "who": "N",
+   "text": "Your counter just beeped seven statues... but this gallery only has six.",
+   "start": 0.15,
+   "max_end": 3.15
+  },
+  {
+   "id": "N02",
+   "who": "N",
+   "text": "The brass plaque reads one rule: never turn your back.",
+   "start": 3.35,
+   "max_end": 5.90
+  },
+  {
+   "id": "N03",
+   "who": "N",
+   "text": "And wet footprints already lead straight off its marble stand.",
+   "start": 6.05,
+   "max_end": 8.55
+  },
+  {
+   "id": "N04",
+   "who": "N",
+   "text": "Every time the ceiling lights blink... you hear stone boots sprint.",
+   "start": 8.80,
+   "max_end": 11.40
+  },
+  {
+   "id": "N05",
+   "who": "N",
+   "text": "When the lights snap back, it's ten feet closer.",
+   "start": 11.55,
+   "max_end": 13.75
+  },
+  {
+   "id": "M01",
+   "who": "M",
+   "text": "I locked the security door... where did it go?",
+   "start": 14.05,
+   "max_end": 16.50,
+   "tempo": 1.04
+  },
+  {
+   "id": "N06",
+   "who": "N",
+   "text": "Camera three is empty. Then camera four clicks on.",
+   "start": 16.75,
+   "max_end": 19.05
+  },
+  {
+   "id": "N07",
+   "who": "N",
+   "text": "Camera four shows your own office... right behind your chair.",
+   "start": 19.40,
+   "max_end": 21.85
+  },
+  {
+   "id": "N08",
+   "who": "N",
+   "text": "You spin around. Nobody's there... just cold stone dust on your shirt.",
+   "start": 22.05,
+   "max_end": 25.00
+  },
+  {
+   "id": "N09",
+   "who": "N",
+   "text": "The power drops to moonlight. You sprint across the main rotunda.",
+   "start": 25.25,
+   "max_end": 28.65
+  },
+  {
+   "id": "N10",
+   "who": "N",
+   "text": "Every glass display case shows it running right beside you.",
+   "start": 28.85,
+   "max_end": 31.10
+  },
+  {
+   "id": "N11",
+   "who": "N",
+   "text": "It drops from the balcony! Cracks split its marble face open.",
+   "start": 31.30,
+   "max_end": 35.20
+  },
+  {
+   "id": "D01",
+   "who": "D",
+   "text": "You blinked... now it's my turn to walk.",
+   "start": 35.45,
+   "max_end": 38.10,
+   "tempo": 0.94
+  },
+  {
+   "id": "N12",
+   "who": "N",
+   "text": "You dive into storage and slam the steel bolt shut.",
+   "start": 38.45,
+   "max_end": 40.70
+  },
+  {
+   "id": "N13",
+   "who": "N",
+   "text": "The pounding stops. Dead silence.",
+   "start": 40.90,
+   "max_end": 42.60
+  },
+  {
+   "id": "N14",
+   "who": "N",
+   "text": "Then claws scrape inside the ceiling vent above you.",
+   "start": 42.80,
+   "max_end": 45.15
+  },
+  {
+   "id": "N15",
+   "who": "N",
+   "text": "It shatters the grate and drags you back!",
+   "start": 47.80,
+   "max_end": 49.85
+  },
+  {
+   "id": "N16",
+   "who": "N",
+   "text": "The seventh pedestal is empty... and your name is on the plaque.",
+   "start": 50.05,
+   "max_end": 52.75
+  },
+  {
+   "id": "N17",
+   "who": "N",
+   "text": "Smash the glass, cut the lights, or stare back? Comment now.",
+   "start": 53.05,
+   "max_end": 55.65,
+   "tempo": 1.10
+  }
+ ]
+}
