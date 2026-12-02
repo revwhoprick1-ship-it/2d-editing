@@ -1,0 +1,1163 @@
+{
+ "voice": "qwen3-tts (Qwen/Qwen3-TTS-12Hz-0.6B-Base)",
+ "sample_rate": 24000,
+ "lines": [
+  {
+   "id": "N01",
+   "who": "N",
+   "text": "The front door just slammed shut... and the lock turned from inside.",
+   "start": 0.15,
+   "end": 3.495,
+   "tempo": 1.36
+  },
+  {
+   "id": "N02",
+   "who": "N",
+   "text": "Someone carved one rule into the wall: never look up.",
+   "start": 3.35,
+   "end": 6.906,
+   "tempo": 1.36
+  },
+  {
+   "id": "N03",
+   "who": "N",
+   "text": "And the salt line at the stairs is already broken.",
+   "start": 6.1,
+   "end": 8.559,
+   "tempo": 1.179
+  },
+  {
+   "id": "N04",
+   "who": "N",
+   "text": "Something heavy just walked across the ceiling above you.",
+   "start": 8.85,
+   "end": 11.41,
+   "tempo": 1.337
+  },
+  {
+   "id": "N05",
+   "who": "N",
+   "text": "Every step shakes plaster off the boards.",
+   "start": 11.65,
+   "end": 13.825,
+   "tempo": 1.36
+  },
+  {
+   "id": "M01",
+   "who": "M",
+   "text": "The back door is chained... what is in here?",
+   "start": 14.05,
+   "end": 16.217,
+   "tempo": 1.04
+  },
+  {
+   "id": "N06",
+   "who": "N",
+   "text": "That wasn't a lock. That was its claw.",
+   "start": 16.8,
+   "end": 19.109,
+   "tempo": 1.174
+  },
+  {
+   "id": "N07",
+   "who": "N",
+   "text": "You pass the cracked mirror... and freeze.",
+   "start": 19.45,
+   "end": 21.81,
+   "tempo": 1.301
+  },
+  {
+   "id": "N08",
+   "who": "N",
+   "text": "Behind your reflection, it is standing right over your shoulder.",
+   "start": 22.05,
+   "end": 25.01,
+   "tempo": 1.263
+  },
+  {
+   "id": "N09",
+   "who": "N",
+   "text": "You spin around. Empty room... until black oil drips on your lens.",
+   "start": 25.3,
+   "end": 29.549,
+   "tempo": 1.36
+  },
+  {
+   "id": "N10",
+   "who": "N",
+   "text": "The chandelier chain snaps. It drops straight into the doorway.",
+   "start": 29.0,
+   "end": 32.706,
+   "tempo": 1.36
+  },
+  {
+   "id": "N11",
+   "who": "N",
+   "text": "Six red eyes open in the dark. A furnace burns inside its ribs.",
+   "start": 32.35,
+   "end": 36.006,
+   "tempo": 1.36
+  },
+  {
+   "id": "D01",
+   "who": "D",
+   "text": "You broke the rule... you looked up.",
+   "start": 35.75,
+   "end": 38.811,
+   "tempo": 1.203
+  },
+  {
+   "id": "N12",
+   "who": "N",
+   "text": "You vault the table and slam the closet shut.",
+   "start": 38.5,
+   "end": 40.71,
+   "tempo": 1.325
+  },
+  {
+   "id": "N13",
+   "who": "N",
+   "text": "The pounding stops. Dead silence.",
+   "start": 40.95,
+   "end": 43.011,
+   "tempo": 1.36
+  },
+  {
+   "id": "N14",
+   "who": "N",
+   "text": "Then something breathes... inside the closet with you.",
+   "start": 42.85,
+   "end": 45.723,
+   "tempo": 1.36
+  },
+  {
+   "id": "N15",
+   "who": "N",
+   "text": "It tears the door off the hinges!",
+   "start": 47.75,
+   "end": 49.781,
+   "tempo": 1.36
+  },
+  {
+   "id": "N16",
+   "who": "N",
+   "text": "It drops right behind you. One second left.",
+   "start": 50.0,
+   "end": 52.696,
+   "tempo": 1.36
+  },
+  {
+   "id": "N17",
+   "who": "N",
+   "text": "Window, mirror, or stairs? Comment now.",
+   "start": 53.05,
+   "end": 56.356,
+   "tempo": 1.36
+  }
+ ],
+ "words": [
+  {
+   "line": "N01",
+   "text": "The",
+   "start": 0.15,
+   "end": 0.73
+  },
+  {
+   "line": "N01",
+   "text": "front",
+   "start": 0.73,
+   "end": 0.91
+  },
+  {
+   "line": "N01",
+   "text": "door",
+   "start": 0.91,
+   "end": 1.05
+  },
+  {
+   "line": "N01",
+   "text": "just",
+   "start": 1.05,
+   "end": 1.25
+  },
+  {
+   "line": "N01",
+   "text": "slammed",
+   "start": 1.25,
+   "end": 1.43
+  },
+  {
+   "line": "N01",
+   "text": "shut...",
+   "start": 1.43,
+   "end": 1.77
+  },
+  {
+   "line": "N01",
+   "text": "and",
+   "start": 1.77,
+   "end": 2.19
+  },
+  {
+   "line": "N01",
+   "text": "the",
+   "start": 2.19,
+   "end": 2.25
+  },
+  {
+   "line": "N01",
+   "text": "lock",
+   "start": 2.25,
+   "end": 2.41
+  },
+  {
+   "line": "N01",
+   "text": "turned",
+   "start": 2.41,
+   "end": 2.63
+  },
+  {
+   "line": "N01",
+   "text": "from",
+   "start": 2.63,
+   "end": 2.79
+  },
+  {
+   "line": "N01",
+   "text": "inside.",
+   "start": 2.79,
+   "end": 3.07
+  },
+  {
+   "line": "N02",
+   "text": "Someone",
+   "start": 3.35,
+   "end": 3.93
+  },
+  {
+   "line": "N02",
+   "text": "carved",
+   "start": 3.93,
+   "end": 4.19
+  },
+  {
+   "line": "N02",
+   "text": "one",
+   "start": 4.19,
+   "end": 4.51
+  },
+  {
+   "line": "N02",
+   "text": "rule",
+   "start": 4.51,
+   "end": 4.73
+  },
+  {
+   "line": "N02",
+   "text": "into",
+   "start": 4.73,
+   "end": 4.95
+  },
+  {
+   "line": "N02",
+   "text": "the",
+   "start": 4.95,
+   "end": 5.03
+  },
+  {
+   "line": "N02",
+   "text": "wall:",
+   "start": 5.03,
+   "end": 5.23
+  },
+  {
+   "line": "N02",
+   "text": "never",
+   "start": 6.21,
+   "end": 6.21
+  },
+  {
+   "line": "N02",
+   "text": "look",
+   "start": 6.21,
+   "end": 6.41
+  },
+  {
+   "line": "N02",
+   "text": "up.",
+   "start": 6.41,
+   "end": 6.57
+  },
+  {
+   "line": "N03",
+   "text": "And",
+   "start": 6.1,
+   "end": 6.5
+  },
+  {
+   "line": "N03",
+   "text": "the",
+   "start": 6.5,
+   "end": 6.56
+  },
+  {
+   "line": "N03",
+   "text": "salt",
+   "start": 6.56,
+   "end": 6.74
+  },
+  {
+   "line": "N03",
+   "text": "line",
+   "start": 6.74,
+   "end": 7.0
+  },
+  {
+   "line": "N03",
+   "text": "at",
+   "start": 7.0,
+   "end": 7.14
+  },
+  {
+   "line": "N03",
+   "text": "the",
+   "start": 7.14,
+   "end": 7.22
+  },
+  {
+   "line": "N03",
+   "text": "stairs",
+   "start": 7.22,
+   "end": 7.44
+  },
+  {
+   "line": "N03",
+   "text": "is",
+   "start": 7.44,
+   "end": 7.64
+  },
+  {
+   "line": "N03",
+   "text": "already",
+   "start": 7.64,
+   "end": 7.84
+  },
+  {
+   "line": "N03",
+   "text": "broken.",
+   "start": 7.84,
+   "end": 8.18
+  },
+  {
+   "line": "N04",
+   "text": "Something",
+   "start": 8.85,
+   "end": 9.11
+  },
+  {
+   "line": "N04",
+   "text": "heavy",
+   "start": 9.11,
+   "end": 9.37
+  },
+  {
+   "line": "N04",
+   "text": "just",
+   "start": 9.37,
+   "end": 9.59
+  },
+  {
+   "line": "N04",
+   "text": "walked",
+   "start": 9.59,
+   "end": 9.83
+  },
+  {
+   "line": "N04",
+   "text": "across",
+   "start": 9.83,
+   "end": 10.15
+  },
+  {
+   "line": "N04",
+   "text": "the",
+   "start": 10.15,
+   "end": 10.35
+  },
+  {
+   "line": "N04",
+   "text": "ceiling",
+   "start": 10.35,
+   "end": 10.57
+  },
+  {
+   "line": "N04",
+   "text": "above",
+   "start": 10.57,
+   "end": 10.81
+  },
+  {
+   "line": "N04",
+   "text": "you.",
+   "start": 10.81,
+   "end": 11.03
+  },
+  {
+   "line": "N05",
+   "text": "Every",
+   "start": 11.65,
+   "end": 12.09
+  },
+  {
+   "line": "N05",
+   "text": "step",
+   "start": 12.09,
+   "end": 12.27
+  },
+  {
+   "line": "N05",
+   "text": "shakes",
+   "start": 12.27,
+   "end": 12.53
+  },
+  {
+   "line": "N05",
+   "text": "plaster",
+   "start": 12.53,
+   "end": 12.73
+  },
+  {
+   "line": "N05",
+   "text": "off",
+   "start": 12.73,
+   "end": 13.01
+  },
+  {
+   "line": "N05",
+   "text": "the",
+   "start": 13.01,
+   "end": 13.13
+  },
+  {
+   "line": "N05",
+   "text": "boards.",
+   "start": 13.13,
+   "end": 13.29
+  },
+  {
+   "line": "M01",
+   "text": "The",
+   "start": 14.05,
+   "end": 14.17
+  },
+  {
+   "line": "M01",
+   "text": "back",
+   "start": 14.17,
+   "end": 14.33
+  },
+  {
+   "line": "M01",
+   "text": "door",
+   "start": 14.33,
+   "end": 14.51
+  },
+  {
+   "line": "M01",
+   "text": "is",
+   "start": 14.51,
+   "end": 14.69
+  },
+  {
+   "line": "M01",
+   "text": "chained...",
+   "start": 14.69,
+   "end": 14.95
+  },
+  {
+   "line": "M01",
+   "text": "what",
+   "start": 15.57,
+   "end": 15.61
+  },
+  {
+   "line": "M01",
+   "text": "is",
+   "start": 15.61,
+   "end": 15.69
+  },
+  {
+   "line": "M01",
+   "text": "in",
+   "start": 15.69,
+   "end": 15.85
+  },
+  {
+   "line": "M01",
+   "text": "here?",
+   "start": 15.85,
+   "end": 16.01
+  },
+  {
+   "line": "N06",
+   "text": "That",
+   "start": 16.8,
+   "end": 17.06
+  },
+  {
+   "line": "N06",
+   "text": "wasn't",
+   "start": 17.06,
+   "end": 17.42
+  },
+  {
+   "line": "N06",
+   "text": "a",
+   "start": 17.42,
+   "end": 17.48
+  },
+  {
+   "line": "N06",
+   "text": "lock.",
+   "start": 17.48,
+   "end": 17.7
+  },
+  {
+   "line": "N06",
+   "text": "That",
+   "start": 18.04,
+   "end": 18.2
+  },
+  {
+   "line": "N06",
+   "text": "was",
+   "start": 18.2,
+   "end": 18.32
+  },
+  {
+   "line": "N06",
+   "text": "its",
+   "start": 18.32,
+   "end": 18.44
+  },
+  {
+   "line": "N06",
+   "text": "claw.",
+   "start": 18.44,
+   "end": 18.7
+  },
+  {
+   "line": "N07",
+   "text": "You",
+   "start": 19.45,
+   "end": 19.97
+  },
+  {
+   "line": "N07",
+   "text": "pass",
+   "start": 19.97,
+   "end": 20.11
+  },
+  {
+   "line": "N07",
+   "text": "the",
+   "start": 20.11,
+   "end": 20.33
+  },
+  {
+   "line": "N07",
+   "text": "cracked",
+   "start": 20.33,
+   "end": 20.47
+  },
+  {
+   "line": "N07",
+   "text": "mirror...",
+   "start": 20.47,
+   "end": 20.79
+  },
+  {
+   "line": "N07",
+   "text": "and",
+   "start": 20.79,
+   "end": 21.25
+  },
+  {
+   "line": "N07",
+   "text": "freeze.",
+   "start": 21.25,
+   "end": 21.43
+  },
+  {
+   "line": "N08",
+   "text": "Behind",
+   "start": 22.05,
+   "end": 22.41
+  },
+  {
+   "line": "N08",
+   "text": "your",
+   "start": 22.41,
+   "end": 22.59
+  },
+  {
+   "line": "N08",
+   "text": "reflection,",
+   "start": 22.59,
+   "end": 22.89
+  },
+  {
+   "line": "N08",
+   "text": "it",
+   "start": 23.37,
+   "end": 23.51
+  },
+  {
+   "line": "N08",
+   "text": "is",
+   "start": 23.51,
+   "end": 23.55
+  },
+  {
+   "line": "N08",
+   "text": "standing",
+   "start": 23.55,
+   "end": 23.79
+  },
+  {
+   "line": "N08",
+   "text": "right",
+   "start": 23.79,
+   "end": 24.05
+  },
+  {
+   "line": "N08",
+   "text": "over",
+   "start": 24.05,
+   "end": 24.27
+  },
+  {
+   "line": "N08",
+   "text": "your",
+   "start": 24.27,
+   "end": 24.37
+  },
+  {
+   "line": "N08",
+   "text": "shoulder.",
+   "start": 24.37,
+   "end": 24.69
+  },
+  {
+   "line": "N09",
+   "text": "You",
+   "start": 25.3,
+   "end": 25.62
+  },
+  {
+   "line": "N09",
+   "text": "spin",
+   "start": 25.62,
+   "end": 25.8
+  },
+  {
+   "line": "N09",
+   "text": "around.",
+   "start": 25.8,
+   "end": 26.12
+  },
+  {
+   "line": "N09",
+   "text": "Empty",
+   "start": 26.64,
+   "end": 26.82
+  },
+  {
+   "line": "N09",
+   "text": "room...",
+   "start": 26.82,
+   "end": 27.16
+  },
+  {
+   "line": "N09",
+   "text": "until",
+   "start": 27.56,
+   "end": 27.92
+  },
+  {
+   "line": "N09",
+   "text": "black",
+   "start": 27.92,
+   "end": 28.14
+  },
+  {
+   "line": "N09",
+   "text": "oil",
+   "start": 28.14,
+   "end": 28.38
+  },
+  {
+   "line": "N09",
+   "text": "drips",
+   "start": 28.38,
+   "end": 28.7
+  },
+  {
+   "line": "N09",
+   "text": "on",
+   "start": 28.7,
+   "end": 28.8
+  },
+  {
+   "line": "N09",
+   "text": "your",
+   "start": 28.8,
+   "end": 28.88
+  },
+  {
+   "line": "N09",
+   "text": "lens.",
+   "start": 28.88,
+   "end": 29.06
+  },
+  {
+   "line": "N10",
+   "text": "The",
+   "start": 29.0,
+   "end": 29.78
+  },
+  {
+   "line": "N10",
+   "text": "chandelier",
+   "start": 29.78,
+   "end": 30.18
+  },
+  {
+   "line": "N10",
+   "text": "chain",
+   "start": 30.18,
+   "end": 30.36
+  },
+  {
+   "line": "N10",
+   "text": "snaps.",
+   "start": 30.36,
+   "end": 30.68
+  },
+  {
+   "line": "N10",
+   "text": "It",
+   "start": 31.08,
+   "end": 31.42
+  },
+  {
+   "line": "N10",
+   "text": "drops",
+   "start": 31.42,
+   "end": 31.56
+  },
+  {
+   "line": "N10",
+   "text": "straight",
+   "start": 31.56,
+   "end": 31.84
+  },
+  {
+   "line": "N10",
+   "text": "into",
+   "start": 31.84,
+   "end": 31.98
+  },
+  {
+   "line": "N10",
+   "text": "the",
+   "start": 31.98,
+   "end": 32.08
+  },
+  {
+   "line": "N10",
+   "text": "doorway.",
+   "start": 32.08,
+   "end": 32.34
+  },
+  {
+   "line": "N11",
+   "text": "Six",
+   "start": 32.35,
+   "end": 32.69
+  },
+  {
+   "line": "N11",
+   "text": "red",
+   "start": 32.69,
+   "end": 32.93
+  },
+  {
+   "line": "N11",
+   "text": "eyes",
+   "start": 32.93,
+   "end": 33.13
+  },
+  {
+   "line": "N11",
+   "text": "open",
+   "start": 33.13,
+   "end": 33.39
+  },
+  {
+   "line": "N11",
+   "text": "in",
+   "start": 33.39,
+   "end": 33.47
+  },
+  {
+   "line": "N11",
+   "text": "the",
+   "start": 33.47,
+   "end": 33.55
+  },
+  {
+   "line": "N11",
+   "text": "dark.",
+   "start": 33.55,
+   "end": 33.73
+  },
+  {
+   "line": "N11",
+   "text": "A",
+   "start": 34.39,
+   "end": 34.41
+  },
+  {
+   "line": "N11",
+   "text": "furnace",
+   "start": 34.41,
+   "end": 34.65
+  },
+  {
+   "line": "N11",
+   "text": "burns",
+   "start": 34.65,
+   "end": 34.95
+  },
+  {
+   "line": "N11",
+   "text": "inside",
+   "start": 34.95,
+   "end": 35.35
+  },
+  {
+   "line": "N11",
+   "text": "its",
+   "start": 35.35,
+   "end": 35.51
+  },
+  {
+   "line": "N11",
+   "text": "ribs.",
+   "start": 35.51,
+   "end": 35.71
+  },
+  {
+   "line": "D01",
+   "text": "You",
+   "start": 35.75,
+   "end": 36.39
+  },
+  {
+   "line": "D01",
+   "text": "broke",
+   "start": 36.39,
+   "end": 36.57
+  },
+  {
+   "line": "D01",
+   "text": "the",
+   "start": 36.57,
+   "end": 36.79
+  },
+  {
+   "line": "D01",
+   "text": "rule...",
+   "start": 36.79,
+   "end": 36.99
+  },
+  {
+   "line": "D01",
+   "text": "you",
+   "start": 37.39,
+   "end": 37.53
+  },
+  {
+   "line": "D01",
+   "text": "looked",
+   "start": 37.53,
+   "end": 37.69
+  },
+  {
+   "line": "D01",
+   "text": "up.",
+   "start": 37.69,
+   "end": 37.93
+  },
+  {
+   "line": "N12",
+   "text": "You",
+   "start": 38.5,
+   "end": 38.9
+  },
+  {
+   "line": "N12",
+   "text": "vault",
+   "start": 38.9,
+   "end": 39.04
+  },
+  {
+   "line": "N12",
+   "text": "the",
+   "start": 39.04,
+   "end": 39.22
+  },
+  {
+   "line": "N12",
+   "text": "table",
+   "start": 39.22,
+   "end": 39.42
+  },
+  {
+   "line": "N12",
+   "text": "and",
+   "start": 39.42,
+   "end": 39.74
+  },
+  {
+   "line": "N12",
+   "text": "slam",
+   "start": 39.74,
+   "end": 39.92
+  },
+  {
+   "line": "N12",
+   "text": "the",
+   "start": 39.92,
+   "end": 40.1
+  },
+  {
+   "line": "N12",
+   "text": "closet",
+   "start": 40.1,
+   "end": 40.22
+  },
+  {
+   "line": "N12",
+   "text": "shut.",
+   "start": 40.22,
+   "end": 40.54
+  },
+  {
+   "line": "N13",
+   "text": "The",
+   "start": 40.95,
+   "end": 41.07
+  },
+  {
+   "line": "N13",
+   "text": "pounding",
+   "start": 41.07,
+   "end": 41.25
+  },
+  {
+   "line": "N13",
+   "text": "stops.",
+   "start": 41.25,
+   "end": 41.63
+  },
+  {
+   "line": "N13",
+   "text": "Dead",
+   "start": 42.35,
+   "end": 42.37
+  },
+  {
+   "line": "N13",
+   "text": "silence.",
+   "start": 42.37,
+   "end": 42.61
+  },
+  {
+   "line": "N14",
+   "text": "Then",
+   "start": 42.85,
+   "end": 43.57
+  },
+  {
+   "line": "N14",
+   "text": "something",
+   "start": 43.57,
+   "end": 43.77
+  },
+  {
+   "line": "N14",
+   "text": "breathes...",
+   "start": 43.77,
+   "end": 44.25
+  },
+  {
+   "line": "N14",
+   "text": "inside",
+   "start": 44.83,
+   "end": 44.83
+  },
+  {
+   "line": "N14",
+   "text": "the",
+   "start": 44.83,
+   "end": 44.97
+  },
+  {
+   "line": "N14",
+   "text": "closet",
+   "start": 44.97,
+   "end": 45.21
+  },
+  {
+   "line": "N14",
+   "text": "with",
+   "start": 45.21,
+   "end": 45.39
+  },
+  {
+   "line": "N14",
+   "text": "you.",
+   "start": 45.39,
+   "end": 45.55
+  },
+  {
+   "line": "N15",
+   "text": "It",
+   "start": 47.75,
+   "end": 47.89
+  },
+  {
+   "line": "N15",
+   "text": "tears",
+   "start": 47.89,
+   "end": 48.09
+  },
+  {
+   "line": "N15",
+   "text": "the",
+   "start": 48.09,
+   "end": 48.33
+  },
+  {
+   "line": "N15",
+   "text": "door",
+   "start": 48.33,
+   "end": 48.47
+  },
+  {
+   "line": "N15",
+   "text": "off",
+   "start": 48.47,
+   "end": 48.63
+  },
+  {
+   "line": "N15",
+   "text": "the",
+   "start": 48.63,
+   "end": 48.73
+  },
+  {
+   "line": "N15",
+   "text": "hinges!",
+   "start": 48.73,
+   "end": 48.89
+  },
+  {
+   "line": "N16",
+   "text": "It",
+   "start": 50.0,
+   "end": 50.32
+  },
+  {
+   "line": "N16",
+   "text": "drops",
+   "start": 50.32,
+   "end": 50.46
+  },
+  {
+   "line": "N16",
+   "text": "right",
+   "start": 50.46,
+   "end": 50.68
+  },
+  {
+   "line": "N16",
+   "text": "behind",
+   "start": 50.68,
+   "end": 50.88
+  },
+  {
+   "line": "N16",
+   "text": "you.",
+   "start": 50.88,
+   "end": 51.2
+  },
+  {
+   "line": "N16",
+   "text": "One",
+   "start": 51.62,
+   "end": 51.8
+  },
+  {
+   "line": "N16",
+   "text": "second",
+   "start": 51.8,
+   "end": 52.02
+  },
+  {
+   "line": "N16",
+   "text": "left.",
+   "start": 52.02,
+   "end": 52.3
+  },
+  {
+   "line": "N17",
+   "text": "Window,",
+   "start": 53.05,
+   "end": 53.31
+  },
+  {
+   "line": "N17",
+   "text": "mirror,",
+   "start": 53.83,
+   "end": 54.15
+  },
+  {
+   "line": "N17",
+   "text": "or",
+   "start": 54.51,
+   "end": 54.57
+  },
+  {
+   "line": "N17",
+   "text": "stairs?",
+   "start": 54.57,
+   "end": 54.79
+  },
+  {
+   "line": "N17",
+   "text": "Comment",
+   "start": 55.63,
+   "end": 55.75
+  },
+  {
+   "line": "N17",
+   "text": "now.",
+   "start": 55.75,
+   "end": 56.01
+  }
+ ],
+ "duration": 56.0
+}

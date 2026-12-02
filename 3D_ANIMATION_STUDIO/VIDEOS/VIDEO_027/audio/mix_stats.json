@@ -1,0 +1,9 @@
+{
+ "master_integrated_lufs": -14.15,
+ "true_peak_dbtp_approx": -2.0,
+ "narration_lufs_pre_master": -16.0,
+ "music_lufs_in_mix": -32.74,
+ "sfx_lufs_in_mix": -13.83,
+ "amb_lufs_in_mix": -36.55,
+ "clipped_samples": 0
+}
