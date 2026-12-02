@@ -1,7 +1,7 @@
 {
- "file": "/home/user/2d-editing/3D_ANIMATION_STUDIO/EXPORTS/VIDEO_027_The_House_Locked_From_Inside.mp4",
+ "file": "/home/user/2d-editing/3D_ANIMATION_STUDIO/EXPORTS/VIDEO_027_The_House_Locked_From_Inside_fixed.mp4",
  "duration_s": 56.0,
- "size_mb": 26.71,
+ "size_mb": 25.03,
  "video": {
   "codec": "h264",
   "profile": "High",
@@ -10,7 +10,7 @@
   "fps": "30/1",
   "pix_fmt": "yuv420p",
   "color_primaries": "bt709",
-  "bitrate_kbps": 3816
+  "bitrate_kbps": 3575
  },
  "audio": {
   "codec": "aac",

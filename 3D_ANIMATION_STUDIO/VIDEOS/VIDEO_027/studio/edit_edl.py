@@ -23,7 +23,7 @@ SEGMENTS = [
         'src': 'ALL',
         'map': [(0.0, 0.0), (DURATION, DURATION * FPS - 1)],
         'fx_t': [
-            (0.00, 0.16, 'glitch'),
+            (0.24, 0.38, 'glitch'),
             (16.70, 16.92, 'glitch'),
             (29.68, 29.88, 'glitch'),
             (45.40, 45.85, 'redflash'),
@@ -72,8 +72,9 @@ OVERLAYS = [
         't0': 0.0,
         't1': DURATION,
         'text': '@insidethemindlessvault',
-        'alpha': 0.40,
-        'y': 1585,
+        'size': 34,
+        'alpha': 0.42,
+        'y': 278,
     },
 ]
 
