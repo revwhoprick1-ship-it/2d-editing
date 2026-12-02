@@ -1,0 +1,145 @@
+{
+ "title": "The Abandoned House Had One Rule: Never Look Up",
+ "duration": 56.0,
+ "fps": 30,
+ "engine": "qwen3-tts",
+ "tempo": 1.07,
+ "lines": [
+  {
+   "id": "N01",
+   "who": "N",
+   "text": "The front door just slammed shut... and the lock turned from inside.",
+   "start": 0.15,
+   "max_end": 3.15
+  },
+  {
+   "id": "N02",
+   "who": "N",
+   "text": "Someone carved one rule into the wall: never look up.",
+   "start": 3.35,
+   "max_end": 5.95
+  },
+  {
+   "id": "N03",
+   "who": "N",
+   "text": "And the salt line at the stairs is already broken.",
+   "start": 6.10,
+   "max_end": 8.60
+  },
+  {
+   "id": "N04",
+   "who": "N",
+   "text": "Something heavy just walked across the ceiling above you.",
+   "start": 8.85,
+   "max_end": 11.45
+  },
+  {
+   "id": "N05",
+   "who": "N",
+   "text": "Every step shakes plaster off the boards.",
+   "start": 11.65,
+   "max_end": 13.75
+  },
+  {
+   "id": "M01",
+   "who": "M",
+   "text": "The back door is chained... what is in here?",
+   "start": 14.05,
+   "max_end": 16.55,
+   "tempo": 1.04
+  },
+  {
+   "id": "N06",
+   "who": "N",
+   "text": "That wasn't a lock. That was its claw.",
+   "start": 16.80,
+   "max_end": 19.15
+  },
+  {
+   "id": "N07",
+   "who": "N",
+   "text": "You pass the cracked mirror... and freeze.",
+   "start": 19.45,
+   "max_end": 21.85
+  },
+  {
+   "id": "N08",
+   "who": "N",
+   "text": "Behind your reflection, it is standing right over your shoulder.",
+   "start": 22.05,
+   "max_end": 25.05
+  },
+  {
+   "id": "N09",
+   "who": "N",
+   "text": "You spin around. Empty room... until black oil drips on your lens.",
+   "start": 25.30,
+   "max_end": 28.75
+  },
+  {
+   "id": "N10",
+   "who": "N",
+   "text": "The chandelier chain snaps. It drops straight into the doorway.",
+   "start": 29.00,
+   "max_end": 32.15
+  },
+  {
+   "id": "N11",
+   "who": "N",
+   "text": "Six red eyes open in the dark. A furnace burns inside its ribs.",
+   "start": 32.35,
+   "max_end": 35.55
+  },
+  {
+   "id": "D01",
+   "who": "D",
+   "text": "You broke the rule... you looked up.",
+   "start": 35.75,
+   "max_end": 38.25,
+   "tempo": 0.94
+  },
+  {
+   "id": "N12",
+   "who": "N",
+   "text": "You vault the table and slam the closet shut.",
+   "start": 38.50,
+   "max_end": 40.75
+  },
+  {
+   "id": "N13",
+   "who": "N",
+   "text": "The pounding stops. Dead silence.",
+   "start": 40.95,
+   "max_end": 42.65
+  },
+  {
+   "id": "N14",
+   "who": "N",
+   "text": "Then something breathes... inside the closet with you.",
+   "start": 42.85,
+   "max_end": 45.20
+  },
+  {
+   "id": "N15",
+   "who": "N",
+   "text": "It tears the door off the hinges!",
+   "start": 47.75,
+   "max_end": 49.75
+  },
+  {
+   "id": "N16",
+   "who": "N",
+   "text": "It drops right behind you. One second left.",
+   "start": 50.00,
+   "max_end": 52.65
+  },
+  {
+   "id": "N17",
+   "who": "N",
+   "text": "Window, mirror, or stairs? Comment now.",
+   "start": 53.05,
+   "max_end": 55.65,
+   "tempo": 1.10
+  }
+ ]
+}
