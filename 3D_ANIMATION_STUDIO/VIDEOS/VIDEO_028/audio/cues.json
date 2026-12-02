@@ -1,0 +1,373 @@
+{
+ "duration": 56.0,
+ "loop": true,
+ "narration": "narration/narration_raw.wav",
+ "narration_offset": 0.0,
+ "music": "music_score.wav",
+ "music_gain_db": -8.5,
+ "targets": {
+  "narration_lufs": -16.0,
+  "master_lufs": -14.0,
+  "true_peak": -1.8,
+  "duck_db": 7.0
+ },
+ "cues": [
+  {
+   "t": 0.0,
+   "file": "AUDIO/sound_effects/comedy/dread_drone.flac",
+   "gain": -16,
+   "bus": "amb",
+   "note": "quiet museum hall sub dread",
+   "loop": true,
+   "dur": 44.5,
+   "fade_in": 0.25,
+   "fade_out": 0.25
+  },
+  {
+   "t": 0.0,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/counter_beep.wav",
+   "gain": -2.0,
+   "bus": "sfx",
+   "note": "FRAME 0: counter beeps 7/6"
+  },
+  {
+   "t": 0.95,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/stone_grind.wav",
+   "gain": -2.5,
+   "bus": "sfx",
+   "note": "marble statue head grinds toward you"
+  },
+  {
+   "t": 2.3,
+   "file": "AUDIO/sound_effects/reactions/dramatic_hit.flac",
+   "gain": -6.0,
+   "bus": "sfx",
+   "note": "realization hit"
+  },
+  {
+   "t": 3.3,
+   "file": "AUDIO/sound_effects/movement/whoosh_short.flac",
+   "gain": -7.5,
+   "bus": "sfx",
+   "note": "pan to brass plaque"
+  },
+  {
+   "t": 5.95,
+   "file": "AUDIO/sound_effects/movement/whoosh_short.flac",
+   "gain": -7.5,
+   "bus": "sfx",
+   "note": "flashlight sweeps down to wet footprints"
+  },
+  {
+   "t": 6.6,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/stone_step.wav",
+   "gain": -6.0,
+   "bus": "sfx",
+   "note": "distant heavy stone step"
+  },
+  {
+   "t": 9.05,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/light_blink.wav",
+   "gain": -3.5,
+   "bus": "sfx",
+   "note": "ceiling light flickers off/on"
+  },
+  {
+   "t": 9.19,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/stone_step.wav",
+   "gain": -2.0,
+   "bus": "sfx",
+   "note": "heavy stone sprint step 1"
+  },
+  {
+   "t": 9.41,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/stone_step.wav",
+   "gain": -1.5,
+   "bus": "sfx",
+   "note": "heavy stone sprint step 2"
+  },
+  {
+   "t": 10.6,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/light_blink.wav",
+   "gain": -3.5,
+   "bus": "sfx",
+   "note": "ceiling light flickers off/on"
+  },
+  {
+   "t": 10.74,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/stone_step.wav",
+   "gain": -2.0,
+   "bus": "sfx",
+   "note": "heavy stone sprint step 1"
+  },
+  {
+   "t": 10.96,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/stone_step.wav",
+   "gain": -1.5,
+   "bus": "sfx",
+   "note": "heavy stone sprint step 2"
+  },
+  {
+   "t": 12.15,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/light_blink.wav",
+   "gain": -3.5,
+   "bus": "sfx",
+   "note": "ceiling light flickers off/on"
+  },
+  {
+   "t": 12.29,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/stone_step.wav",
+   "gain": -2.0,
+   "bus": "sfx",
+   "note": "heavy stone sprint step 1"
+  },
+  {
+   "t": 12.51,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/stone_step.wav",
+   "gain": -1.5,
+   "bus": "sfx",
+   "note": "heavy stone sprint step 2"
+  },
+  {
+   "t": 13.95,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/steel_bolt.wav",
+   "gain": -3.0,
+   "bus": "sfx",
+   "note": "security glass door locks"
+  },
+  {
+   "t": 16.7,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/counter_beep.wav",
+   "gain": -4.5,
+   "bus": "sfx",
+   "note": "CCTV channel switches to CAM 4"
+  },
+  {
+   "t": 19.25,
+   "file": "AUDIO/sound_effects/comedy/glitch_stab.flac",
+   "gain": -5.5,
+   "bus": "sfx",
+   "note": "CAM 4 glitch reveal behind chair"
+  },
+  {
+   "t": 20.1,
+   "file": "AUDIO/sound_effects/bio/heartbeat_lubdub.flac",
+   "gain": -6.0,
+   "bus": "sfx",
+   "note": "heartbeat rising",
+   "loop": true,
+   "dur": 4.8,
+   "fade_out": 0.2
+  },
+  {
+   "t": 22.0,
+   "file": "AUDIO/sound_effects/movement/whoosh_short.flac",
+   "gain": -5.0,
+   "bus": "sfx",
+   "note": "spin around in chair"
+  },
+  {
+   "t": 23.6,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/stone_grind.wav",
+   "gain": -5.5,
+   "bus": "sfx",
+   "note": "faint stone scrape behind"
+  },
+  {
+   "t": 25.2,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/light_blink.wav",
+   "gain": -2.0,
+   "bus": "sfx",
+   "note": "museum main power drops to moonlight"
+  },
+  {
+   "t": 25.8,
+   "file": "AUDIO/sound_effects/movement/footstep_hard.flac",
+   "gain": -5.0,
+   "bus": "sfx",
+   "note": "sprinting across marble rotunda"
+  },
+  {
+   "t": 26.2,
+   "file": "AUDIO/sound_effects/movement/footstep_hard.flac",
+   "gain": -5.0,
+   "bus": "sfx",
+   "note": "sprinting across marble rotunda"
+  },
+  {
+   "t": 26.6,
+   "file": "AUDIO/sound_effects/movement/footstep_hard.flac",
+   "gain": -5.0,
+   "bus": "sfx",
+   "note": "sprinting across marble rotunda"
+  },
+  {
+   "t": 27.0,
+   "file": "AUDIO/sound_effects/movement/footstep_hard.flac",
+   "gain": -5.0,
+   "bus": "sfx",
+   "note": "sprinting across marble rotunda"
+  },
+  {
+   "t": 27.4,
+   "file": "AUDIO/sound_effects/movement/footstep_hard.flac",
+   "gain": -5.0,
+   "bus": "sfx",
+   "note": "sprinting across marble rotunda"
+  },
+  {
+   "t": 27.8,
+   "file": "AUDIO/sound_effects/movement/footstep_hard.flac",
+   "gain": -5.0,
+   "bus": "sfx",
+   "note": "sprinting across marble rotunda"
+  },
+  {
+   "t": 28.2,
+   "file": "AUDIO/sound_effects/movement/footstep_hard.flac",
+   "gain": -5.0,
+   "bus": "sfx",
+   "note": "sprinting across marble rotunda"
+  },
+  {
+   "t": 29.0,
+   "file": "AUDIO/sound_effects/movement/footstep_hard.flac",
+   "gain": -5.0,
+   "bus": "sfx",
+   "note": "sprinting across marble rotunda"
+  },
+  {
+   "t": 29.4,
+   "file": "AUDIO/sound_effects/movement/footstep_hard.flac",
+   "gain": -5.0,
+   "bus": "sfx",
+   "note": "sprinting across marble rotunda"
+  },
+  {
+   "t": 29.8,
+   "file": "AUDIO/sound_effects/movement/footstep_hard.flac",
+   "gain": -5.0,
+   "bus": "sfx",
+   "note": "sprinting across marble rotunda"
+  },
+  {
+   "t": 31.15,
+   "file": "AUDIO/sound_effects/transitions/bass_impact.flac",
+   "gain": -1.5,
+   "bus": "sfx",
+   "note": "statue drops from balcony onto marble!"
+  },
+  {
+   "t": 31.4,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/stone_crack.wav",
+   "gain": -1.5,
+   "bus": "sfx",
+   "note": "marble face splits open"
+  },
+  {
+   "t": 32.5,
+   "file": "AUDIO/sound_effects/reactions/dramatic_hit.flac",
+   "gain": -4.0,
+   "bus": "sfx",
+   "note": "glowing eyes ignite"
+  },
+  {
+   "t": 38.35,
+   "file": "AUDIO/sound_effects/movement/whoosh_short.flac",
+   "gain": -5.0,
+   "bus": "sfx",
+   "note": "dive into restoration room"
+  },
+  {
+   "t": 39.4,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/steel_bolt.wav",
+   "gain": -1.5,
+   "bus": "sfx",
+   "note": "heavy steel door slams & bolts"
+  },
+  {
+   "t": 40.1,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/stone_step.wav",
+   "gain": -1.5,
+   "bus": "sfx",
+   "note": "heavy bang 1 on steel door"
+  },
+  {
+   "t": 40.55,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/stone_step.wav",
+   "gain": -1.0,
+   "bus": "sfx",
+   "note": "heavy bang 2 on steel door"
+  },
+  {
+   "t": 42.85,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/vent_scrape.wav",
+   "gain": -3.0,
+   "bus": "sfx",
+   "note": "claws scraping inside ceiling vent above"
+  },
+  {
+   "t": 45.35,
+   "file": "AUDIO/sound_effects/comedy/dread_drone.flac",
+   "gain": -14,
+   "bus": "amb",
+   "note": "dread returns on jumpscare",
+   "loop": true,
+   "dur": 10.6,
+   "fade_in": 0.05,
+   "fade_out": 0.2
+  },
+  {
+   "t": 45.35,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/jumpscare_shatter.wav",
+   "gain": 1.5,
+   "bus": "sfx",
+   "note": "JUMPSCARE: vent grate + glass shatters + stone shriek!"
+  },
+  {
+   "t": 45.35,
+   "file": "AUDIO/sound_effects/transitions/bass_impact.flac",
+   "gain": -2.0,
+   "bus": "sfx",
+   "note": "chest-shaking sub hit"
+  },
+  {
+   "t": 47.75,
+   "file": "AUDIO/sound_effects/movement/whoosh_short.flac",
+   "gain": -5.0,
+   "bus": "sfx",
+   "note": "dragged back to Gallery 4"
+  },
+  {
+   "t": 50.0,
+   "file": "VIDEOS/VIDEO_028/audio/custom_sfx/stone_grind.wav",
+   "gain": -3.5,
+   "bus": "sfx",
+   "note": "plaque carved reveal"
+  },
+  {
+   "t": 51.1,
+   "file": "AUDIO/sound_effects/bio/heartbeat_lubdub.flac",
+   "gain": -4.5,
+   "bus": "sfx",
+   "note": "pounding heart finale",
+   "loop": true,
+   "dur": 4.4,
+   "fade_out": 0.2
+  },
+  {
+   "t": 53.0,
+   "file": "AUDIO/sound_effects/reactions/dramatic_hit.flac",
+   "gain": -4.5,
+   "bus": "sfx",
+   "note": "choice card slam"
+  },
+  {
+   "t": 55.05,
+   "file": "AUDIO/sound_effects/mimic/loop_swell.flac",
+   "gain": -2.5,
+   "bus": "sfx",
+   "note": "loop swell into Frame 0 beep!"
+  }
+ ]
+}

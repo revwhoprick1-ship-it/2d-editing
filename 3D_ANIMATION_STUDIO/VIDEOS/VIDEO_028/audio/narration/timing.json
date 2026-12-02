@@ -1,0 +1,1283 @@
+{
+ "voice": "qwen3-tts (Qwen/Qwen3-TTS-12Hz-0.6B-Base)",
+ "sample_rate": 24000,
+ "lines": [
+  {
+   "id": "N01",
+   "who": "N",
+   "text": "Your counter just beeped seven statues... but this gallery only has six.",
+   "start": 0.15,
+   "end": 4.115,
+   "tempo": 1.36
+  },
+  {
+   "id": "N02",
+   "who": "N",
+   "text": "The brass plaque reads one rule: never turn your back.",
+   "start": 3.35,
+   "end": 6.264,
+   "tempo": 1.36
+  },
+  {
+   "id": "N03",
+   "who": "N",
+   "text": "And wet footprints already lead straight off its marble stand.",
+   "start": 6.05,
+   "end": 8.795,
+   "tempo": 1.36
+  },
+  {
+   "id": "N04",
+   "who": "N",
+   "text": "Every time the ceiling lights blink... you hear stone boots sprint.",
+   "start": 8.8,
+   "end": 11.968,
+   "tempo": 1.36
+  },
+  {
+   "id": "N05",
+   "who": "N",
+   "text": "When the lights snap back, it's ten feet closer.",
+   "start": 11.55,
+   "end": 13.71,
+   "tempo": 1.21
+  },
+  {
+   "id": "M01",
+   "who": "M",
+   "text": "I locked the security door... where did it go?",
+   "start": 14.05,
+   "end": 16.459,
+   "tempo": 1.068
+  },
+  {
+   "id": "N06",
+   "who": "N",
+   "text": "Camera three is empty. Then camera four clicks on.",
+   "start": 16.75,
+   "end": 19.632,
+   "tempo": 1.36
+  },
+  {
+   "id": "N07",
+   "who": "N",
+   "text": "Camera four shows your own office... right behind your chair.",
+   "start": 19.4,
+   "end": 21.895,
+   "tempo": 1.36
+  },
+  {
+   "id": "N08",
+   "who": "N",
+   "text": "You spin around. Nobody's there... just cold stone dust on your shirt.",
+   "start": 22.05,
+   "end": 25.712,
+   "tempo": 1.36
+  },
+  {
+   "id": "N09",
+   "who": "N",
+   "text": "The power drops to moonlight. You sprint across the main rotunda.",
+   "start": 25.25,
+   "end": 28.653,
+   "tempo": 1.36
+  },
+  {
+   "id": "N10",
+   "who": "N",
+   "text": "Every glass display case shows it running right beside you.",
+   "start": 28.85,
+   "end": 31.377,
+   "tempo": 1.36
+  },
+  {
+   "id": "N11",
+   "who": "N",
+   "text": "It drops from the balcony! Cracks split its marble face open.",
+   "start": 31.3,
+   "end": 35.13,
+   "tempo": 1.07
+  },
+  {
+   "id": "D01",
+   "who": "D",
+   "text": "You blinked... now it's my turn to walk.",
+   "start": 35.45,
+   "end": 38.661,
+   "tempo": 1.068
+  },
+  {
+   "id": "N12",
+   "who": "N",
+   "text": "You dive into storage and slam the steel bolt shut.",
+   "start": 38.45,
+   "end": 40.661,
+   "tempo": 1.35
+  },
+  {
+   "id": "N13",
+   "who": "N",
+   "text": "The pounding stops. Dead silence.",
+   "start": 40.9,
+   "end": 43.807,
+   "tempo": 1.36
+  },
+  {
+   "id": "N14",
+   "who": "N",
+   "text": "Then claws scrape inside the ceiling vent above you.",
+   "start": 42.8,
+   "end": 45.11,
+   "tempo": 1.239
+  },
+  {
+   "id": "N15",
+   "who": "N",
+   "text": "It shatters the grate and drags you back!",
+   "start": 47.8,
+   "end": 49.829,
+   "tempo": 1.36
+  },
+  {
+   "id": "N16",
+   "who": "N",
+   "text": "The seventh pedestal is empty... and your name is on the plaque.",
+   "start": 50.05,
+   "end": 53.123,
+   "tempo": 1.36
+  },
+  {
+   "id": "N17",
+   "who": "N",
+   "text": "Smash the glass, cut the lights, or stare back? Comment now.",
+   "start": 53.05,
+   "end": 56.29,
+   "tempo": 1.36
+  }
+ ],
+ "words": [
+  {
+   "line": "N01",
+   "text": "Your",
+   "start": 0.15,
+   "end": 0.57
+  },
+  {
+   "line": "N01",
+   "text": "counter",
+   "start": 0.57,
+   "end": 0.75
+  },
+  {
+   "line": "N01",
+   "text": "just",
+   "start": 0.75,
+   "end": 1.03
+  },
+  {
+   "line": "N01",
+   "text": "beeped",
+   "start": 1.03,
+   "end": 1.33
+  },
+  {
+   "line": "N01",
+   "text": "seven",
+   "start": 1.33,
+   "end": 1.59
+  },
+  {
+   "line": "N01",
+   "text": "statues...",
+   "start": 1.59,
+   "end": 1.89
+  },
+  {
+   "line": "N01",
+   "text": "but",
+   "start": 2.41,
+   "end": 2.63
+  },
+  {
+   "line": "N01",
+   "text": "this",
+   "start": 2.63,
+   "end": 2.77
+  },
+  {
+   "line": "N01",
+   "text": "gallery",
+   "start": 2.77,
+   "end": 2.95
+  },
+  {
+   "line": "N01",
+   "text": "only",
+   "start": 2.95,
+   "end": 3.33
+  },
+  {
+   "line": "N01",
+   "text": "has",
+   "start": 3.33,
+   "end": 3.47
+  },
+  {
+   "line": "N01",
+   "text": "six.",
+   "start": 3.47,
+   "end": 3.67
+  },
+  {
+   "line": "N02",
+   "text": "The",
+   "start": 3.35,
+   "end": 3.45
+  },
+  {
+   "line": "N02",
+   "text": "brass",
+   "start": 3.45,
+   "end": 3.57
+  },
+  {
+   "line": "N02",
+   "text": "plaque",
+   "start": 3.57,
+   "end": 3.83
+  },
+  {
+   "line": "N02",
+   "text": "reads",
+   "start": 3.83,
+   "end": 4.11
+  },
+  {
+   "line": "N02",
+   "text": "one",
+   "start": 4.11,
+   "end": 4.41
+  },
+  {
+   "line": "N02",
+   "text": "rule:",
+   "start": 4.41,
+   "end": 4.63
+  },
+  {
+   "line": "N02",
+   "text": "never",
+   "start": 5.27,
+   "end": 5.53
+  },
+  {
+   "line": "N02",
+   "text": "turn",
+   "start": 5.53,
+   "end": 5.73
+  },
+  {
+   "line": "N02",
+   "text": "your",
+   "start": 5.73,
+   "end": 5.83
+  },
+  {
+   "line": "N02",
+   "text": "back.",
+   "start": 5.83,
+   "end": 5.99
+  },
+  {
+   "line": "N03",
+   "text": "And",
+   "start": 6.05,
+   "end": 6.53
+  },
+  {
+   "line": "N03",
+   "text": "wet",
+   "start": 6.53,
+   "end": 6.65
+  },
+  {
+   "line": "N03",
+   "text": "footprints",
+   "start": 6.65,
+   "end": 6.93
+  },
+  {
+   "line": "N03",
+   "text": "already",
+   "start": 6.93,
+   "end": 7.31
+  },
+  {
+   "line": "N03",
+   "text": "lead",
+   "start": 7.31,
+   "end": 7.55
+  },
+  {
+   "line": "N03",
+   "text": "straight",
+   "start": 7.55,
+   "end": 7.79
+  },
+  {
+   "line": "N03",
+   "text": "off",
+   "start": 7.79,
+   "end": 7.97
+  },
+  {
+   "line": "N03",
+   "text": "its",
+   "start": 7.97,
+   "end": 8.09
+  },
+  {
+   "line": "N03",
+   "text": "marble",
+   "start": 8.09,
+   "end": 8.25
+  },
+  {
+   "line": "N03",
+   "text": "stand.",
+   "start": 8.25,
+   "end": 8.55
+  },
+  {
+   "line": "N04",
+   "text": "Every",
+   "start": 8.8,
+   "end": 9.18
+  },
+  {
+   "line": "N04",
+   "text": "time",
+   "start": 9.18,
+   "end": 9.4
+  },
+  {
+   "line": "N04",
+   "text": "the",
+   "start": 9.4,
+   "end": 9.52
+  },
+  {
+   "line": "N04",
+   "text": "ceiling",
+   "start": 9.52,
+   "end": 9.66
+  },
+  {
+   "line": "N04",
+   "text": "lights",
+   "start": 9.66,
+   "end": 9.94
+  },
+  {
+   "line": "N04",
+   "text": "blink...",
+   "start": 9.94,
+   "end": 10.16
+  },
+  {
+   "line": "N04",
+   "text": "you",
+   "start": 10.58,
+   "end": 10.68
+  },
+  {
+   "line": "N04",
+   "text": "hear",
+   "start": 10.68,
+   "end": 10.82
+  },
+  {
+   "line": "N04",
+   "text": "stone",
+   "start": 10.82,
+   "end": 11.06
+  },
+  {
+   "line": "N04",
+   "text": "boots",
+   "start": 11.06,
+   "end": 11.24
+  },
+  {
+   "line": "N04",
+   "text": "sprint.",
+   "start": 11.24,
+   "end": 11.48
+  },
+  {
+   "line": "N05",
+   "text": "When",
+   "start": 11.55,
+   "end": 11.69
+  },
+  {
+   "line": "N05",
+   "text": "the",
+   "start": 11.69,
+   "end": 11.77
+  },
+  {
+   "line": "N05",
+   "text": "lights",
+   "start": 11.77,
+   "end": 11.93
+  },
+  {
+   "line": "N05",
+   "text": "snap",
+   "start": 11.93,
+   "end": 12.21
+  },
+  {
+   "line": "N05",
+   "text": "back,",
+   "start": 12.21,
+   "end": 12.51
+  },
+  {
+   "line": "N05",
+   "text": "it's",
+   "start": 12.65,
+   "end": 12.75
+  },
+  {
+   "line": "N05",
+   "text": "ten",
+   "start": 12.75,
+   "end": 12.91
+  },
+  {
+   "line": "N05",
+   "text": "feet",
+   "start": 12.91,
+   "end": 13.09
+  },
+  {
+   "line": "N05",
+   "text": "closer.",
+   "start": 13.09,
+   "end": 13.35
+  },
+  {
+   "line": "M01",
+   "text": "I",
+   "start": 14.05,
+   "end": 14.19
+  },
+  {
+   "line": "M01",
+   "text": "locked",
+   "start": 14.19,
+   "end": 14.35
+  },
+  {
+   "line": "M01",
+   "text": "the",
+   "start": 14.35,
+   "end": 14.53
+  },
+  {
+   "line": "M01",
+   "text": "security",
+   "start": 14.53,
+   "end": 14.81
+  },
+  {
+   "line": "M01",
+   "text": "door...",
+   "start": 14.81,
+   "end": 15.13
+  },
+  {
+   "line": "M01",
+   "text": "where",
+   "start": 15.73,
+   "end": 15.89
+  },
+  {
+   "line": "M01",
+   "text": "did",
+   "start": 15.89,
+   "end": 15.99
+  },
+  {
+   "line": "M01",
+   "text": "it",
+   "start": 15.99,
+   "end": 16.07
+  },
+  {
+   "line": "M01",
+   "text": "go?",
+   "start": 16.07,
+   "end": 16.25
+  },
+  {
+   "line": "N06",
+   "text": "Camera",
+   "start": 16.75,
+   "end": 17.13
+  },
+  {
+   "line": "N06",
+   "text": "three",
+   "start": 17.13,
+   "end": 17.37
+  },
+  {
+   "line": "N06",
+   "text": "is",
+   "start": 17.37,
+   "end": 17.55
+  },
+  {
+   "line": "N06",
+   "text": "empty.",
+   "start": 17.55,
+   "end": 17.77
+  },
+  {
+   "line": "N06",
+   "text": "Then",
+   "start": 18.23,
+   "end": 18.41
+  },
+  {
+   "line": "N06",
+   "text": "camera",
+   "start": 18.41,
+   "end": 18.59
+  },
+  {
+   "line": "N06",
+   "text": "four",
+   "start": 18.59,
+   "end": 18.89
+  },
+  {
+   "line": "N06",
+   "text": "clicks",
+   "start": 18.89,
+   "end": 19.11
+  },
+  {
+   "line": "N06",
+   "text": "on.",
+   "start": 19.11,
+   "end": 19.29
+  },
+  {
+   "line": "N07",
+   "text": "Camera",
+   "start": 19.4,
+   "end": 19.62
+  },
+  {
+   "line": "N07",
+   "text": "four",
+   "start": 19.62,
+   "end": 19.84
+  },
+  {
+   "line": "N07",
+   "text": "shows",
+   "start": 19.84,
+   "end": 20.06
+  },
+  {
+   "line": "N07",
+   "text": "your",
+   "start": 20.06,
+   "end": 20.3
+  },
+  {
+   "line": "N07",
+   "text": "own",
+   "start": 20.3,
+   "end": 20.42
+  },
+  {
+   "line": "N07",
+   "text": "office...",
+   "start": 20.42,
+   "end": 20.62
+  },
+  {
+   "line": "N07",
+   "text": "right",
+   "start": 20.98,
+   "end": 21.16
+  },
+  {
+   "line": "N07",
+   "text": "behind",
+   "start": 21.16,
+   "end": 21.28
+  },
+  {
+   "line": "N07",
+   "text": "your",
+   "start": 21.28,
+   "end": 21.48
+  },
+  {
+   "line": "N07",
+   "text": "chair.",
+   "start": 21.48,
+   "end": 21.66
+  },
+  {
+   "line": "N08",
+   "text": "You",
+   "start": 22.05,
+   "end": 22.49
+  },
+  {
+   "line": "N08",
+   "text": "spin",
+   "start": 22.49,
+   "end": 22.63
+  },
+  {
+   "line": "N08",
+   "text": "around.",
+   "start": 22.63,
+   "end": 22.87
+  },
+  {
+   "line": "N08",
+   "text": "Nobody's",
+   "start": 23.43,
+   "end": 23.65
+  },
+  {
+   "line": "N08",
+   "text": "there...",
+   "start": 23.65,
+   "end": 23.81
+  },
+  {
+   "line": "N08",
+   "text": "just",
+   "start": 24.33,
+   "end": 24.33
+  },
+  {
+   "line": "N08",
+   "text": "cold",
+   "start": 24.33,
+   "end": 24.57
+  },
+  {
+   "line": "N08",
+   "text": "stone",
+   "start": 24.57,
+   "end": 24.89
+  },
+  {
+   "line": "N08",
+   "text": "dust",
+   "start": 24.89,
+   "end": 25.05
+  },
+  {
+   "line": "N08",
+   "text": "on",
+   "start": 25.05,
+   "end": 25.21
+  },
+  {
+   "line": "N08",
+   "text": "your",
+   "start": 25.21,
+   "end": 25.31
+  },
+  {
+   "line": "N08",
+   "text": "shirt.",
+   "start": 25.31,
+   "end": 25.49
+  },
+  {
+   "line": "N09",
+   "text": "The",
+   "start": 25.25,
+   "end": 25.57
+  },
+  {
+   "line": "N09",
+   "text": "power",
+   "start": 25.57,
+   "end": 25.71
+  },
+  {
+   "line": "N09",
+   "text": "drops",
+   "start": 25.71,
+   "end": 26.01
+  },
+  {
+   "line": "N09",
+   "text": "to",
+   "start": 26.01,
+   "end": 26.19
+  },
+  {
+   "line": "N09",
+   "text": "moonlight.",
+   "start": 26.19,
+   "end": 26.47
+  },
+  {
+   "line": "N09",
+   "text": "You",
+   "start": 27.13,
+   "end": 27.15
+  },
+  {
+   "line": "N09",
+   "text": "sprint",
+   "start": 27.15,
+   "end": 27.33
+  },
+  {
+   "line": "N09",
+   "text": "across",
+   "start": 27.33,
+   "end": 27.61
+  },
+  {
+   "line": "N09",
+   "text": "the",
+   "start": 27.61,
+   "end": 27.79
+  },
+  {
+   "line": "N09",
+   "text": "main",
+   "start": 27.79,
+   "end": 27.93
+  },
+  {
+   "line": "N09",
+   "text": "rotunda.",
+   "start": 27.93,
+   "end": 28.25
+  },
+  {
+   "line": "N10",
+   "text": "Every",
+   "start": 28.85,
+   "end": 29.09
+  },
+  {
+   "line": "N10",
+   "text": "glass",
+   "start": 29.09,
+   "end": 29.27
+  },
+  {
+   "line": "N10",
+   "text": "display",
+   "start": 29.27,
+   "end": 29.51
+  },
+  {
+   "line": "N10",
+   "text": "case",
+   "start": 29.51,
+   "end": 29.83
+  },
+  {
+   "line": "N10",
+   "text": "shows",
+   "start": 29.83,
+   "end": 30.05
+  },
+  {
+   "line": "N10",
+   "text": "it",
+   "start": 30.05,
+   "end": 30.19
+  },
+  {
+   "line": "N10",
+   "text": "running",
+   "start": 30.19,
+   "end": 30.33
+  },
+  {
+   "line": "N10",
+   "text": "right",
+   "start": 30.33,
+   "end": 30.53
+  },
+  {
+   "line": "N10",
+   "text": "beside",
+   "start": 30.53,
+   "end": 30.73
+  },
+  {
+   "line": "N10",
+   "text": "you.",
+   "start": 30.73,
+   "end": 30.99
+  },
+  {
+   "line": "N11",
+   "text": "It",
+   "start": 31.3,
+   "end": 31.46
+  },
+  {
+   "line": "N11",
+   "text": "drops",
+   "start": 31.46,
+   "end": 31.68
+  },
+  {
+   "line": "N11",
+   "text": "from",
+   "start": 31.68,
+   "end": 31.94
+  },
+  {
+   "line": "N11",
+   "text": "the",
+   "start": 31.94,
+   "end": 32.04
+  },
+  {
+   "line": "N11",
+   "text": "balcony!",
+   "start": 32.04,
+   "end": 32.38
+  },
+  {
+   "line": "N11",
+   "text": "Cracks",
+   "start": 33.36,
+   "end": 33.56
+  },
+  {
+   "line": "N11",
+   "text": "split",
+   "start": 33.56,
+   "end": 33.86
+  },
+  {
+   "line": "N11",
+   "text": "its",
+   "start": 33.86,
+   "end": 34.04
+  },
+  {
+   "line": "N11",
+   "text": "marble",
+   "start": 34.04,
+   "end": 34.2
+  },
+  {
+   "line": "N11",
+   "text": "face",
+   "start": 34.2,
+   "end": 34.58
+  },
+  {
+   "line": "N11",
+   "text": "open.",
+   "start": 34.58,
+   "end": 34.84
+  },
+  {
+   "line": "D01",
+   "text": "You",
+   "start": 35.45,
+   "end": 35.67
+  },
+  {
+   "line": "D01",
+   "text": "blinked...",
+   "start": 35.67,
+   "end": 35.83
+  },
+  {
+   "line": "D01",
+   "text": "now",
+   "start": 36.41,
+   "end": 36.73
+  },
+  {
+   "line": "D01",
+   "text": "it's",
+   "start": 36.73,
+   "end": 36.97
+  },
+  {
+   "line": "D01",
+   "text": "my",
+   "start": 36.97,
+   "end": 37.09
+  },
+  {
+   "line": "D01",
+   "text": "turn",
+   "start": 37.09,
+   "end": 37.33
+  },
+  {
+   "line": "D01",
+   "text": "to",
+   "start": 37.33,
+   "end": 37.49
+  },
+  {
+   "line": "D01",
+   "text": "walk.",
+   "start": 37.49,
+   "end": 37.71
+  },
+  {
+   "line": "N12",
+   "text": "You",
+   "start": 38.45,
+   "end": 38.61
+  },
+  {
+   "line": "N12",
+   "text": "dive",
+   "start": 38.61,
+   "end": 38.75
+  },
+  {
+   "line": "N12",
+   "text": "into",
+   "start": 38.75,
+   "end": 38.95
+  },
+  {
+   "line": "N12",
+   "text": "storage",
+   "start": 38.95,
+   "end": 39.23
+  },
+  {
+   "line": "N12",
+   "text": "and",
+   "start": 39.23,
+   "end": 39.45
+  },
+  {
+   "line": "N12",
+   "text": "slam",
+   "start": 39.45,
+   "end": 39.63
+  },
+  {
+   "line": "N12",
+   "text": "the",
+   "start": 39.63,
+   "end": 39.77
+  },
+  {
+   "line": "N12",
+   "text": "steel",
+   "start": 39.77,
+   "end": 39.93
+  },
+  {
+   "line": "N12",
+   "text": "bolt",
+   "start": 39.93,
+   "end": 40.13
+  },
+  {
+   "line": "N12",
+   "text": "shut.",
+   "start": 40.13,
+   "end": 40.39
+  },
+  {
+   "line": "N13",
+   "text": "The",
+   "start": 40.9,
+   "end": 41.5
+  },
+  {
+   "line": "N13",
+   "text": "pounding",
+   "start": 41.5,
+   "end": 41.7
+  },
+  {
+   "line": "N13",
+   "text": "stops.",
+   "start": 41.7,
+   "end": 42.06
+  },
+  {
+   "line": "N13",
+   "text": "Dead",
+   "start": 42.82,
+   "end": 42.94
+  },
+  {
+   "line": "N13",
+   "text": "silence.",
+   "start": 42.94,
+   "end": 43.2
+  },
+  {
+   "line": "N14",
+   "text": "Then",
+   "start": 42.8,
+   "end": 43.04
+  },
+  {
+   "line": "N14",
+   "text": "claws",
+   "start": 43.04,
+   "end": 43.28
+  },
+  {
+   "line": "N14",
+   "text": "scrape",
+   "start": 43.28,
+   "end": 43.62
+  },
+  {
+   "line": "N14",
+   "text": "inside",
+   "start": 43.62,
+   "end": 43.92
+  },
+  {
+   "line": "N14",
+   "text": "the",
+   "start": 43.92,
+   "end": 44.12
+  },
+  {
+   "line": "N14",
+   "text": "ceiling",
+   "start": 44.12,
+   "end": 44.3
+  },
+  {
+   "line": "N14",
+   "text": "vent",
+   "start": 44.3,
+   "end": 44.54
+  },
+  {
+   "line": "N14",
+   "text": "above",
+   "start": 44.54,
+   "end": 44.78
+  },
+  {
+   "line": "N14",
+   "text": "you.",
+   "start": 44.78,
+   "end": 44.96
+  },
+  {
+   "line": "N15",
+   "text": "It",
+   "start": 47.8,
+   "end": 47.96
+  },
+  {
+   "line": "N15",
+   "text": "shatters",
+   "start": 47.96,
+   "end": 48.28
+  },
+  {
+   "line": "N15",
+   "text": "the",
+   "start": 48.28,
+   "end": 48.46
+  },
+  {
+   "line": "N15",
+   "text": "grate",
+   "start": 48.46,
+   "end": 48.66
+  },
+  {
+   "line": "N15",
+   "text": "and",
+   "start": 48.66,
+   "end": 49.06
+  },
+  {
+   "line": "N15",
+   "text": "drags",
+   "start": 49.06,
+   "end": 49.3
+  },
+  {
+   "line": "N15",
+   "text": "you",
+   "start": 49.3,
+   "end": 49.42
+  },
+  {
+   "line": "N15",
+   "text": "back!",
+   "start": 49.42,
+   "end": 49.6
+  },
+  {
+   "line": "N16",
+   "text": "The",
+   "start": 50.05,
+   "end": 50.59
+  },
+  {
+   "line": "N16",
+   "text": "seventh",
+   "start": 50.59,
+   "end": 50.79
+  },
+  {
+   "line": "N16",
+   "text": "pedestal",
+   "start": 50.79,
+   "end": 51.23
+  },
+  {
+   "line": "N16",
+   "text": "is",
+   "start": 51.23,
+   "end": 51.33
+  },
+  {
+   "line": "N16",
+   "text": "empty...",
+   "start": 51.33,
+   "end": 51.51
+  },
+  {
+   "line": "N16",
+   "text": "and",
+   "start": 51.51,
+   "end": 52.15
+  },
+  {
+   "line": "N16",
+   "text": "your",
+   "start": 52.15,
+   "end": 52.25
+  },
+  {
+   "line": "N16",
+   "text": "name",
+   "start": 52.25,
+   "end": 52.41
+  },
+  {
+   "line": "N16",
+   "text": "is",
+   "start": 52.41,
+   "end": 52.53
+  },
+  {
+   "line": "N16",
+   "text": "on",
+   "start": 52.53,
+   "end": 52.61
+  },
+  {
+   "line": "N16",
+   "text": "the",
+   "start": 52.61,
+   "end": 52.69
+  },
+  {
+   "line": "N16",
+   "text": "plaque.",
+   "start": 52.69,
+   "end": 52.85
+  },
+  {
+   "line": "N17",
+   "text": "Smash",
+   "start": 53.05,
+   "end": 53.43
+  },
+  {
+   "line": "N17",
+   "text": "the",
+   "start": 53.43,
+   "end": 53.65
+  },
+  {
+   "line": "N17",
+   "text": "glass,",
+   "start": 53.65,
+   "end": 53.81
+  },
+  {
+   "line": "N17",
+   "text": "cut",
+   "start": 53.99,
+   "end": 54.11
+  },
+  {
+   "line": "N17",
+   "text": "the",
+   "start": 54.11,
+   "end": 54.21
+  },
+  {
+   "line": "N17",
+   "text": "lights,",
+   "start": 54.21,
+   "end": 54.39
+  },
+  {
+   "line": "N17",
+   "text": "or",
+   "start": 54.41,
+   "end": 54.63
+  },
+  {
+   "line": "N17",
+   "text": "stare",
+   "start": 54.63,
+   "end": 54.81
+  },
+  {
+   "line": "N17",
+   "text": "back?",
+   "start": 54.81,
+   "end": 55.01
+  },
+  {
+   "line": "N17",
+   "text": "Comment",
+   "start": 55.83,
+   "end": 55.83
+  },
+  {
+   "line": "N17",
+   "text": "now.",
+   "start": 55.83,
+   "end": 56.09
+  }
+ ],
+ "duration": 56.0
+}
